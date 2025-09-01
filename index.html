@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dignity Wellness Center Kenya</title>
+    <link rel="shortcut icon" href="WellnesImages/NewFavicon.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" integrity="sha384-1BmE4kWBq78iYhFld6z9e8f5a" crossorigin="anonymous">
+    <script src="script.js"></script>
+</head>
+
+<!-- Nav section -->
+<nav class="navbar">
+    <div class="nav-logo">Dignity Wellness</div>
+    <img src="WellnesImages/NewFavicon.jpg" alt="hero image" style="width: 80px; height: 80px; margin-bottom: 20px; border-radius: 5px;"> 
+    <div class="hamburger" id="hamburger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#specialist">Specialist</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#login">Login</a></li>
+    </ul>
+</nav>
+<script>
+// Hamburger menu toggle
+const hamburger = document.getElementById('hamburger-menu');
+const navLinks = document.getElementById('nav-links');
+hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('nav-active');
+    hamburger.classList.toggle('open');
+});
+</script>
+
+<body class="container">
+
+    <h1 class="text-center">Welcome to Dignity Wellness Center Kenya</h1>
+
+
+
+    <p class="text-center">
+        Dignity Wellness Center is dedicated to providing holistic health services to our clients. Rejuvenate your body and mind with our expert team dedicate to your wellbeing. We offer a range of services including counseling, nutrition advice, and wellness programs tailored to your needs.
+        At Dignity wellness we believe in a wholistic approach to health, empowering our clients to achieve optimal wellbeing through our veriety of tailored therapies. Our expiirienced practitoners are dedicated to providing compassionate care and support on your wellness journey
+    </p>
+
+    <div class="services-list">
+        <p><a href="about.html">Our services include:</a></p>
+        <ul class="services">
+            <li>Frequency Therapy</li>
+            <li>Chiropractic Therapy</li>
+            <li>Bioresonance Therapy</li>
+            <li>Meridian Therapy</li>
+            <li>Biofeedback Therapy</li>
+            <li>I-terra Therapy</li>
+        </ul>
+    </div>
+    
+    <!-- I'll continue and style the following sections as designed in the image using tailwindcss and custom CSS -->
+</body>
+<!-- Footer -->
+ <div class="footer">
+    <p class="FooterParagraph">Reach out on our social media handles</p>
+    <ul class="social-media-links">
+        <li><a href="https://www.facebook.com/DignityWellness"><img src="WellnesImages/social media icons/facebook_733549.png" alt="facebook" style="width: 20px; height: 20px;"> Facebook </a></li>
+        <li><a href="https://www.instagram.com/DignityWellness"><img src="WellnesImages/social media icons/instagram_2504918.png" alt="instagram" style="width: 20px; height: 20px;"> Instagram</a></li>
+        <li><a href="https://www.twitter.com/DignityWellness"><img src="WellnesImages/social media icons/twitter (1).png" alt="twitter" style="width: 20px; height: 20px;"> Twitter</a></li>
+    </ul>
+ </div>
+</html>
